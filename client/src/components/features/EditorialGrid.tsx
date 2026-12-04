@@ -8,7 +8,8 @@ type EditorialGridProps = {
 
 function EditorialGrid({ collection }: EditorialGridProps) {
   const [selectedLook, setSelectedLook] = useState<EditorialLook | null>(null);
-
+  const isSelected = (look: EditorialLook) => selectedLook?.id === look.id;
+  
   return (
     <>
       <div
@@ -17,10 +18,12 @@ function EditorialGrid({ collection }: EditorialGridProps) {
           gridTemplateColumns: "repeat(4, 1fr)",
           gap: "20px",
           padding: "40px 40px 40px 40px",
+          transition: "filter 0.3s ease, opacity 0.3s ease"
         }}
       >
         {collection.map((look) => (
-          <div key={look.id} style={{ textAlign: "left", height: "400px" }}>
+          
+          <div key={look.id} style={{ textAlign: "left", height: "400px", filter: selectedLook && !isSelected(look) ? "blur(2px)" : "none", opacity: selectedLook && !isSelected(look) ? 0.8 : 1, transition: "filter 0.3s ease, opacity 0.3s ease",}}>
             <div style={{ position: "relative" }}>
               <img
                 src={look.coverImage}
