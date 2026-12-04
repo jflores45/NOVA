@@ -36,7 +36,7 @@ function ProductGridSmall({ collection }: ProductGridSmallProps) {
 
   return (
     <div style={{ padding: "20px 50px" }}>
-      <h2>Buy the Look</h2>
+      <h2>Shop this Season</h2>
       <div
         style={{
           display: "grid",
