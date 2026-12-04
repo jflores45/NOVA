@@ -606,35 +606,58 @@ export const colorTrends = [
     title: "Tomato Red",
     season: "Fall 2026",
     slug: "tomato-red",
-    description: "A soft yellow tone appearing across tailoring, knitwear, and accessories.",
+    description: "Confident, a little theatrical. Tomato red is the coat you spot from across the street, and it's best worn without apology. Pair it with mocha, cream and washed denim, keep everything else quiet, and let one piece carry the red. It gets real depth in knit, leather and satin.",
     colorHex: "#d00c23",
     featured: true,
 
     slides: [
       {
         imageUrl: "/images/Fall_Runway/TR-chanel-fall-2026-ready-to-wear.webp",
+        vidUrl: "/images/Fall_Runway/TR-Chanel-fall26-readytowear.webm",
+        
         designer: "Chanel",
-        season: "Fall 2026",
+        director: "Matthieu Blazy",
+        season: "Paris Fall 2026: Ready to Wear",
+        model: "Vika Evseeva - Look ?"
       },
       {
         imageUrl: "/images/Fall_Runway/TR-louis-vuitton-fall-2026.webp",
+        vidUrl: "/images/Fall_Runway/louis-vuitton-fall-2026.mp4",
+
         designer: "Louis Vuitton",
-        season: "Fall 2026",
+        director: "Pharrell Williams",
+        stylist: "Matthew Henson",
+        season: "Paris Fall 2026: Men's Ready to Wear",
+        model: "Timilehin Owolabi - Look 1"
       },
       {
         imageUrl: "/images/Fall_Runway/TR_willy-chavarria-fall-2025.webp",
+        vidUrl: "/images/Fall_Runway/TR_willy-chavarria-fall-2025.mp4",
+
         designer: "Willy Chavarria",
-        season: "Fall 2025",
+        director: "Willy Chavarria",
+        stylist: "Carlos Nazario",
+        season: "Paris Fall 2025: Men's Ready to Wear",
+        model: "? - Look 46"
       },
       {
         imageUrl: "/images/Fall_Runway/TR_Chanel Fall 2025.png",
-        designer: "Bottega Veneta",
-        season: "Fall 2025",
+        vidUrl: "/images/Fall_Runway/TR_Chanel Fall 2025.mp4",
+
+        designer: "Chanel",
+        director: "Matthieu Blazy",
+        season: "Paris Fall 2025: Women's Ready to Wear",
+        model: "Sofia Steinberg - Look 25"
       },
       {
         imageUrl: "/images/Fall_Runway/TR_Lacoste Fall 2026.png",
-        designer: "Paloma Wool",
-        season: "Fall 2026",
+        vidUrl: "/images/Fall_Runway/TR_Lacoste Fall 2026.mp4",
+
+        designer: "Lacoste",
+        stylist: "Jacob K",
+        director: "Pelagia Kolotouros",
+        season: "Fall Paris 2026: Ready to Wear",
+        model: "? - Look 29"
       },
     ],
   },
@@ -642,35 +665,57 @@ export const colorTrends = [
     title: "Powder Pink",
     season: "Fall 2026",
     slug: "powder-pink",
-    description: "A soft yellow tone appearing across tailoring, knitwear, and accessories.",
+    description: "Soft, warm and a little nostalgic, powder pink feels like a quiet morning, delicate without being sweet. Layer it with butter yellow or cream for a tonal look, or ground it with mocha. It looks best in fluid fabrics like silk, fine knit and cotton poplin.",
     colorHex: "#f0cec0",
     featured: true,
 
     slides: [
       {
         imageUrl: "/images/Fall_Runway/PP-chanel-fall-2026-couture-credit-gorunway.webp",
+        vidUrl: "/images/Fall_Runway/FSH-1783529851382-044v01a.webm",
+
         designer: "Chanel",
-        season: "Fall 2026",
+        director: "Matthieu Blazy",
+        season: "Paris Fall 2026: Haute Couture",
+        model: "Pang Yi - Look 35"
       },
       {
         imageUrl: "/images/Fall_Runway/PP-shushu-tong-fall-2026-ready-to-wear-shanghai-credit-brand.webp",
+        vidUrl: "",
+
         designer: "Shushu Tong",
-        season: "Fall 2026",
+        director: "Liushu Lei and Yutong Jiang",
+        stylist: "Liu Xiao",
+        season: "Shanghai Fall 2026: Ready to Wear",
+        model: "?"
       },
       {
         imageUrl: "/images/Fall_Runway/PP-carven-fall25.webp",
+        vidUrl: "",
+
         designer: "Carven",
-        season: "Fall 2026",
+        director: "Mark Howard Thomas",
+        season: "Paris Fall 2025: Ready to Wear",
+        model: "Wang Fei - Look 20"
       },
       {
         imageUrl: "/images/Fall_Runway/PP-amiri-fall-2026.webp",
+        vidUrl: "/images/Fall_Runway/PP-amiri-fall-2026.mp4",
+
         designer: "Amiri",
-        season: "Fall 2026",
+        director: "Mike Amiri",
+        stylist: "Ellie Grace Cumming",
+        season: "Paris Fall 2026: Men's Ready to Wear",
+        model: "Lebo Malope - Look 6"
       },
       {
         imageUrl: "/images/Fall_Runway/PP-chanel-fall-2026-ready-to-wear.webp",
+        vidUrl: "/images/Fall_Runway/PP-chanel-f26-readytowear.webm",
+
         designer: "Chanel",
-        season: "Fall 2026",
+        director: "Matthieu Blazy",
+        season: "Paris Fall 2026: Women's Ready to Wear",
+        model: "Renée - Look 13"
       },
     ],
   },
@@ -678,35 +723,60 @@ export const colorTrends = [
     title: "Butter Yellow",
     season: "Fall 2026",
     slug: "butter-yellow",
-    description: "A soft yellow tone appearing across tailoring, knitwear, and accessories.",
+    description: "Creamy, bright and easy, butter yellow brings light into a wardrobe without shouting about it. Wear it against denim, white or powder pink, or with mocha for contrast. Cashmere and soft cotton make the color look even richer.",
     colorHex: "#faf7d9",
     featured: true,
 
     slides: [
       {
         imageUrl: "/images/Fall_Runway/BY-schiaparelli-fall-2026-ready-to-wear.webp",
+        vidUrl: "",
+
         designer: "Schiaparelli",
-        season: "Fall 2026",
+        director: "Daniel Roseberry",
+        stylist: "Marie Chaix ",
+        season: "Paris Fall 2026: ",
+        model: "? - Look 3"
       },
       {
         imageUrl: "/images/Fall_Runway/BY-sacai-fall-2026.webp",
+        vidUrl: "",
+
         designer: "Sacai",
-        season: "Fall 2026",
+        director: "Chitose Abe",
+        stylist: "Karl Templer",
+        season: "Paris Fall 2026: Ready to Wear",
+        model: "Frauke Nijs - Look 51"
       },
       {
         imageUrl: "/images/Fall_Runway/BY_Chanel Fall 2026.png",
+        vidUrl: "/images/Fall_Runway/FSH-1788427152715-002v01.webm",
+
         designer: "Chanel",
-        season: "Fall 2026",
+        director: "Matthieu Blazy",
+        stylist: "",
+        season: "Paris Fall 2026: Women's Ready to Wear",
+        model: "Bhavitha Mandava - Look 2"
       },
       {
         imageUrl: "/images/Fall_Runway/BY_gucci_f25.png",
+        vidUrl: "/images/Fall_Runway/BY-gucci-fall25-look10m.mp4",
+
         designer: "Gucci",
-        season: "Fall 2026",
+        director: "Gucci design studio",
+        stylist: "Suzanne Koller",
+        season: "Milan Fall 2025: Ready to Wear",
+        model: "Abdulsalam Adeigbe - Look 10"
       },
       {
         imageUrl: "/images/Fall_Runway/BY_W_gucci_f25.png",
+        vidUrl: "/images/Fall_Runway/BY-gucci-fall25-look10.mp4",
+
         designer: "Gucci",
-        season: "Fall 2026",
+        director: "Gucci design studio",
+        stylist: "Suzanne Koller",
+        season: "Milan Fall 2025: Ready to Wear",
+        model: "Vanessa Warg - Look 10"
       },
     ],
   },
@@ -714,30 +784,50 @@ export const colorTrends = [
     title: "Mocha Mousse",
     season: "Fall 2026",
     slug: "mocha-mousse",
-    description: "A soft yellow tone appearing across tailoring, knitwear, and accessories.",
+    description: "Deep, warm and expensive-looking, mocha is the color of an understated wardrobe that never has to try. It works as the base for everything else in the palette, especially tomato red and butter yellow. Suede, wool and leather give it the most richness.",
     colorHex: "#56433a",
     featured: true,
 
     slides: [
       {
         imageUrl: "/images/Fall_Runway/MM_gucci_f25.png",
+        vidUrl: "/images/Fall_Runway/mm-gucci-fall25-look23.mp4",
+
         designer: "Gucci",
-        season: "Fall 2026",
+        director: "Gucci design studio",
+        stylist: "Suzanne Koller",
+        season: "Milan Fall 2025: Ready to Wear",
+        model: "Ella Dalton - Look 23"
       },
       {
         imageUrl: "/images/Fall_Runway/MM-giorgio-armani-fall-2026.webp",
+        vidUrl: "/images/Fall_Runway/MM-giorgio-armani-fall-2026.mp4",
+
         designer: "Giorgio Armani",
-        season: "Fall 2026",
+        director: "Leo Dell'Orco",
+        stylist: "",
+        season: "Milan Fall 2026: Men's Ready to Wear",
+        model: "? - Look 59"
       },
       {
         imageUrl: "/images/Fall_Runway/MM-amiri-fall-2026-menswear-credit-gorunway.webp",
+        vidUrl: "/images/Fall_Runway/MM-amiri-fall-2026-menswear-credit-gorunway.mp4",
+
         designer: "Amiri",
-        season: "Fall 2026",
+        director: "Mike Amiri",
+        stylist: "Ellie Grace Cumming",
+        season: "Paris Fall 2026: Men's Ready to Wear",
+        model: "Nana Yaw Akuamoah - Look 19"
       },
       {
         imageUrl: "/images/Fall_Runway/MM-dolce-and-gabbana-fall-2025.webp",
+        vidUrl: "/images/Fall_Runway/MM-dolce-and-gabbana-fall-2025.mp4",
+
         designer: "Dolce and Gabbana",
-        season: "Fall 2026",
+        director: "Domenico Dolce and Stefano Gabbana ",
+        stylist: "Karl Templer",
+        season: "Milan Fall 2026: Men's Redy to Wear",
+        model: "Matthew Seymour - Look 11"
       },
     ],
   },
@@ -745,35 +835,60 @@ export const colorTrends = [
     title: "Lime Green",
     season: "Fall 2026",
     slug: "lime-green",
-    description: "A soft yellow tone appearing across tailoring, knitwear, and accessories.",
+    description: "Sharp, playful and unexpected, lime green is the one with an edge, the shade you wear when you want to be remembered. Use it as an accent against mocha or deep neutrals, such as a bag, a scarf or one piece in a sea of dark tones. A little goes a long way.",
     colorHex: "#aaad2b",
     featured: true,
 
     slides: [
       {
         imageUrl: "/images/Fall_Runway/LG-christian-dior-fall-2026-couture-credit-gorunway.webp",
+        vidUrl: "/images/Fall_Runway/LG-christian-dior-fall-2026-couture-credit-gorunway.mp4",
+
         designer: "Christian Dior",
-        season: "Fall 2026",
+        director: "Jonathan Anderson",
+        stylist: "Benjamin Bruno",
+        season: "Paris Fall 2026: Haute Couture",
+        model: "? - Look 5"
       },
       {
         imageUrl: "/images/Fall_Runway/LG-shushu-tong-fall-2026-ready-to-wear-shanghai-credit-brand.webp",
+        vidUrl: "/images/Fall_Runway/LG-shushu-tong-fall-2026-ready-to-wear-shanghai-credit-brand.mp4",
+
         designer: "shushu tong",
-        season: "Fall 2026",
+        director: "Liushu Lei and Yutong Jiang",
+        stylist: "Liu Xiao",
+        season: "Shanghai Fall 2026: Ready to Wear",
+        model: "? - Look 15"
       },
       {
         imageUrl: "/images/Fall_Runway/LG-comme-des-garcons-homme-plus-fall-2025.webp",
-        designer: "Labrum London",
-        season: "Fall 2025",
+        vidUrl: "/images/Fall_Runway/LG-comme-des-garcons-homme-plus-fall-2025.mp4",
+
+        designer: "Comme des Garçons Homme Plus",
+        director: "Rei Kawakubo",
+        stylist: "Rei Kawakubo",
+        season: "Paris Fall 2025: Men's Ready to Wear",
+        model: "Jibriil Ollow - Look 1"
       },
       {
         imageUrl: "/images/Fall_Runway/LG_gucci_f25_2.png",
-        designer: "Christian Dior",
-        season: "Fall 2025",
+        vidUrl: "/images/Fall_Runway/gucci-fall26-look13.mp4",
+
+        designer: "Gucci",
+        director: "Gucci design studio",
+        stylist: "Suzanne Koller",
+        season: "Milan Fall 2025: Ready to Wear",
+        model: "? - Look 13"
       },
       {
         imageUrl: "/images/Fall_Runway/LG_Chanel Fall 2025.png",
-        designer: "Bottega Venteta",
-        season: "Fall 2025",
+        vidUrl: "/images/Fall_Runway/LG_Chanel Fall 2025.mp4",
+
+        designer: "Chanel design studio",
+        director: "Louise Trotter",
+        stylist: "",
+        season: "Paris Fall 2025: Women's Ready to Wear",
+        model: "Claire Marie Biegalski - Look 26"
       },
     ],
   },

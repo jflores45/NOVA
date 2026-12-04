@@ -211,10 +211,14 @@ model ColorTrend {
 model TrendSlide {
   id String @id @default(uuid())
 
-  imageUrl String
+  imageUrl String?
+  vidUrl   String?
 
   designer String
+  director String
+  stylist  String?
   season   String
+  model    String?
 
   sortOrder Int
 

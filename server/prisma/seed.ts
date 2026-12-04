@@ -116,8 +116,12 @@ for (const look of editorialLooks) {
         slides: {
           create: trend.slides.map((slide, index) => ({
             imageUrl: slide.imageUrl,
+            vidUrl: slide.vidUrl,
             designer: slide.designer,
+            director: slide.director,
+            stylist: slide.stylist,
             season: slide.season,
+            model: slide.model,
             sortOrder: index + 1,
           })),
         },
