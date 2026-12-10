@@ -12,8 +12,12 @@ export type ColorTrend = {
 export type TrendSlide = {
   id: string;
   imageUrl: string;
+  vidUrl?: string;
   designer: string;
+  director: string;
   season: string;
+  stylist?: String;
+  model?: string;
   sortOrder: number;
   trendId: string;
 };
