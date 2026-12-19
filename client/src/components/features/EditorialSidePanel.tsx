@@ -9,8 +9,6 @@ type ProductCardProps = {
 
 function EditorialSidePanel({ products, onClose }: ProductCardProps) {
 
-  // const [size, setSize] = useState<string | null>(null);
-
   return (
     <div
       style={{
@@ -22,7 +20,6 @@ function EditorialSidePanel({ products, onClose }: ProductCardProps) {
         height: "100vh",
         boxSizing: "border-box",
         padding: "30px",
-        // background: "rgba(246, 243, 239)",
         background: "white",
         color: "#05152a",
         zIndex: 1000,
@@ -101,8 +98,8 @@ function EditorialSidePanel({ products, onClose }: ProductCardProps) {
               </p>
             </div>
 
-            <select style={{ width: "60%", padding: "9px",}}>
-              <option value="">Select size</option>
+            <select style={{ width: "60%", padding: "9px", appearance: "none",}}>
+              <option value="">Select size * </option>
               <option value="small">S</option>
               <option value="medium">M</option>
               <option value="large">L</option>

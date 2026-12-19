@@ -38,10 +38,10 @@ function EditorialCard({ collection }: EditorialCardProps) {
             WebkitBackdropFilter: "blur(10px)",
             color: "white",
             padding: "18px 32px",
-            width: "36%",
+            width: "32%",
             borderRadius: "6px",
             border: "0.5px solid white",
-            fontSize: "medium",
+            // fontSize: "medium",
           }}
         >
           Shop Now
