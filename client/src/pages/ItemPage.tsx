@@ -11,7 +11,7 @@ function ItemPage() {
   useEffect(() => {
     async function loadItem() {
       try {
-        const url = `${import.meta.env.VITE_API_URL}/api/products/${id}`;
+        const url =`${import.meta.env.VITE_API_URL}/api/products/${id}`;
 
         const response = await fetch(url);
 
