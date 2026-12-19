@@ -86,10 +86,10 @@ function TrendCard({ color, setColor }: TrendCardProps) {
   return (
     <div>
       <div style={{ padding: "0px 40px" }}>
-        <div>
-          <h1>2026</h1>
-          <h1>FALL COLOR TRENDS: {selectedTrend.title.toUpperCase()}</h1>
-        </div>
+      <h1 style={{ margin: 0, lineHeight: 1.5 }}>
+        <span style={{ display: "block", fontSize: "1em" }}>2026</span>
+        FALL COLOR TRENDS: {selectedTrend.title.toUpperCase()}
+      </h1>
 
         <div style={{ width: "90%", margin: "0 auto", paddingTop: "30px" }}>
           <div
