@@ -16,7 +16,7 @@ export type TrendSlide = {
   designer: string;
   director: string;
   season: string;
-  stylist?: String;
+  stylist?: string;
   model?: string;
   sortOrder: number;
   trendId: string;

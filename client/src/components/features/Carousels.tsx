@@ -100,9 +100,13 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
   const metals = metallics[color] ?? [];
 
   const next = () => setCurrentIndex((i) => (i + 1) % slides.length);
+  const [prevIndex, setPrevIndex] = useState(currentIndex);
 
-  useEffect(() => {
+  if (currentIndex !== prevIndex) {
+    setPrevIndex(currentIndex);
     setplayVid(false);
+  }
+  useEffect(() => {
     if (!slide.vidUrl) return;
     
     const timer = setTimeout(() => {
@@ -111,7 +115,6 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
   
     return () => clearTimeout(timer);
   }, [currentIndex, slide.vidUrl]);
-
 
   return (
     <>

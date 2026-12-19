@@ -18,9 +18,13 @@ function ExpandCarousel({
   const slide = slides[currentIndex];
   const [playVid, setplayVid] = useState(false);
   
+  const [prevIndex, setPrevIndex] = useState(currentIndex);
+  if (currentIndex !== prevIndex) {
+    setPrevIndex(currentIndex);
+    setplayVid(false);
+  }
 
   useEffect(() => {
-    setplayVid(false);
     if (!slide.vidUrl) return;
     
     const timer = setTimeout(() => {

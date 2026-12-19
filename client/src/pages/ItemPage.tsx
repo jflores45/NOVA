@@ -2,41 +2,43 @@ import { useParams } from "react-router-dom";
 import { useState, useEffect } from "react";
 import type { Product } from "../types/Product";
 
+// const SIZE_ORDER = ["xs", "s", "m", "l", "xl"];
+
 function ItemPage() {
   const { id } = useParams();
   const [item, setItem] = useState<Product | null>(null);
   const [itemImage, setItemImage] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  // const [color, setColor] = useState<string | null>(null);
+  // const [size, setSize] = useState<string | null>(null);
+  const [status, setStatus] = useState< "loading" | "ready" | "notfound" | "error">("loading");
+  // const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     async function loadItem() {
       try {
-        const url =`${import.meta.env.VITE_API_URL}/api/products/${id}`;
+        const res = await fetch(`${import.meta.env.VITE_API_URL}/api/products/${id}`);
 
-        const response = await fetch(url);
-
-        if (!response.ok) {
-          throw new Error("Unable to load item.");
+        if (res.status === 404) {
+          setStatus("notfound");
+          return;
         }
+        if (!res.ok) throw new Error("Request failed");
 
-        const data: Product = await response.json();
-
+        const data: Product = await res.json();
         setItem(data);
+        setStatus("ready");
+
       } catch {
-        setError("Unable to load item.");
+        setStatus("error");
       }
     }
 
     loadItem();
   }, [id]);
 
-  if (error) {
-    return <p>Something went wrong: {error}</p>;
-  }
-
-  if (!item) {
-    return <p>Loading product...</p>;
-  }
+   if (status === "loading") return <p>Loading...</p>;
+  if (status === "error") return <p>Something went wrong. Please try again.</p>;
+  if (status === "notfound" || !item) return <h2>Item not found</h2>;
 
   return (
     <div
@@ -90,7 +92,9 @@ function ItemPage() {
           <p>${item.price}</p>
           <p>{item.description}</p>
 
+            {/* have alter text for sold out */}
           <button type="button">ADD TO CART</button>
+
         </div>
       </div>
     </div>

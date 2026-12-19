@@ -1,6 +1,6 @@
 // import { useState } from "react";
 
-function Dropdown({}) {
+function Dropdown() {
 //   const [isOpen, setIsOpen] = useState(false);
 
   return (

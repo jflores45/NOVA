@@ -10,11 +10,14 @@ function ProductGridSmall({ collection }: ProductGridSmallProps) {
   const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [prevCollection, setPrevCollection] = useState(collection);
 
-  useEffect(() => {
+  if (prevCollection !== collection){
+    setPrevCollection(collection);
     setLoading(true);
     setError(null);
-
+  }
+  useEffect(() => {
     let url = `${import.meta.env.VITE_API_URL}/api/products`;
 
     if (collection) {
