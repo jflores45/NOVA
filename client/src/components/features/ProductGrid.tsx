@@ -12,9 +12,10 @@ type ProductFilters = {
 type ProductGridProps = {
   category?: string;
   filters: ProductFilters;
+  sortBy: string;
 };
 
-function ProductGrid({ category, filters }: ProductGridProps) {
+function ProductGrid({ category, filters, sortBy }: ProductGridProps) {
   const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -31,6 +32,28 @@ function ProductGrid({ category, filters }: ProductGridProps) {
     }
     return params.toString();
   }, [category, filters]);
+
+  const sortedProducts = useMemo(() => {
+    const result = [...products];
+  
+    switch (sortBy) {
+      case "price-asc":
+        return result.sort((a, b) => a.price - b.price);
+  
+      case "price-desc":
+        return result.sort((a, b) => b.price - a.price);
+  
+      case "newest":
+        return result.sort(
+          (a, b) =>
+            new Date(b.createdAt).getTime() -
+            new Date(a.createdAt).getTime()
+        );
+  
+      default:
+        return result;
+    }
+  }, [products, sortBy]);
 
   useEffect(() => {
     fetch(`${import.meta.env.VITE_API_URL}/api/products?${query}`)
@@ -54,12 +77,13 @@ function ProductGrid({ category, filters }: ProductGridProps) {
       style={{
         display: "grid",
         gridTemplateColumns: "repeat(4, 1fr)",
-        gap: "20px",
-        padding: "130px 40px 100px 40px",
-        width: "80%",
+        gap: "30px",
+        width: "90%",
+        margin: "0 auto",
+        boxSizing: "border-box"
       }}
     >
-      {products.map((p) => (
+     {sortedProducts.map((p) => (
         <ProductCard key={p.id} product={p} />
       ))}
     </div>
