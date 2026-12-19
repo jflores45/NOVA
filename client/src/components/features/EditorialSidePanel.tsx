@@ -1,6 +1,4 @@
 import type { Product } from "../../types/Product";
-// import Dropdown from "../ui/DropDown";
-import { useState } from "react";
 
 type ProductCardProps = {
   products: Product[];
