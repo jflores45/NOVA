@@ -76,11 +76,18 @@ const palette: Record<string, string[]> = {
 };
 
 const textile: Record<string, string[]> = {
-  "tomato-red": ["wool", "dark_denim", "medium_denim", "gold", "silver"],
+  "tomato-red": ["wool", "dark_denim", "medium_denim"],
   "powder-pink": ["wool", "light_denim", "silver"],
   "butter-yellow": ["wool", "dark_denim", "medium_denim", "cashmere", "silk"],
   "mocha-mousse": ["wool", "dark_denim", "medium_denim", "light_denim"],
   "lime-green": ["wool", "dark_denim", "medium_denim"],
+};
+const metallics: Record<string, string[]> = {
+  "tomato-red": ["gold", "silver"],
+  "powder-pink": ["wool", "light_denim", "silver"],
+  "butter-yellow": ["silk"],
+  "mocha-mousse": ["silk"],
+  "lime-green": ["silk"],
 };
 
 function Carousels({ slides, color, description, interval = 12000 }: CarouselProps) {
@@ -90,6 +97,7 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
   const slide = slides[currentIndex];
   const partners = palette[color] ?? [];
   const fabric = textile[color] ?? [];
+  const metals = metallics[color] ?? [];
 
   const next = () => setCurrentIndex((i) => (i + 1) % slides.length);
 
@@ -116,9 +124,9 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
       /> 
     ) : (
       <div>
-        <div style={{ display: "flex", justifyContent: "space-between", gap: "40px", backgroundColor: "#f7f7f7", padding: "0px 20px 0px 0px"}}>
+        <div style={{ display: "flex", justifyContent: "space-between", backgroundColor: "#f7f7f7", padding: "0px 20px 0px 0px"}}>
           <div style={{ display: "flex", justifyContent: "center", flexDirection:"column" }}>
-            <div style={{ width: "550px", height: "800px" }}>
+            <div style={{ width: "550px", height: "800px"}}>
               {playVid && slide.vidUrl ? (
                 <video
                   key={slide.vidUrl}
@@ -150,30 +158,55 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
               )}
             </div>
           </div>
+          
+          <div style={{ display: "flex", background:"#171717", marginRight: "20px"}}>
+              <button onClick={() => setExpand(true)} style={{border: "none", background:"none", cursor: "pointer", width:"36px", display: "flex", alignItems: "center", }}>
+                <img 
+                  src="/images/menu.png"
+                  alt="expand"
+                  width="35px"
+                  height="25px"
+                  style={{ transform: "rotate(90deg)",}}
+                />
+              </button>
+          </div>
 
           {/* Runway Info */}
-          <div style={{ margin: "0 auto", background: "none", padding:"40px 20px" }}>
-              <h2 style={{ margin: "0 0 8px 0" }}>{slide.designer}</h2>
-              <h3>{slide.season}</h3>
-              <p>{description}</p>
-              <p>Creative Director: {slide.director}</p>
-
-              {slide.model && <p>Model: {slide.model}</p>}
-
+          <div style={{ margin: "0 auto", background: "none", padding:"40px 40px", marginBottom: "20px"}}>
+              
+              <div>
+                <h3 style={{ margin: "0 0 8px 0" }}>{slide.designer?.toUpperCase()} &middot; RUNWAY EDITORIAL</h3>
+                <h4 style={{ margin: "0 0 12px 0" }}>{slide.season}</h4>
+                <p>{description}</p>
+              </div>
+              
+              <div style={{paddingBottom:"10px"}}>
+                <div style={{display:"flex", justifyContent:"space-between"}}>
+                  <p>CREATIVE DIRECTOR: </p>
+                  <p>{slide.director}</p>
+                </div>
+                <hr/>
+               
+                <div style={{display:"flex", justifyContent:"space-between"}}>
+                  <p>MODEL: </p>
+                  {slide.model && <p>{slide.model}</p>}
+                </div>
+                <hr/>
+              </div>
+              
               {partners.length > 0 && (
                 <div>
-                  <h3>Pairs with:</h3>
-                  <div style={{ display: "flex", gap: "10px" }}>
+                  <h4 style={{ marginBottom: "12px" }}>COMPLEMENTARY COLORS:</h4>
+                  <div style={{ display: "flex", gap: "14px", }}>
                     {partners.map((key) => (
                       <div
                         key={key}
                         title={pairings[key].name}
                         style={{
-                          width: "45px",
-                          height: "45px",
+                          width: "40px",
+                          height: "40px",
                           borderRadius: "50%",
                           background: pairings[key].hex,
-                          border: "1px solid rgba(255,255,255,0.3)",
                         }}
                       />
                     ))}
@@ -183,20 +216,19 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
 
               {fabric.length > 0 && (
                 <div>
-                  <h3>Fabrics:</h3>
-                  <div style={{ display: "flex", gap: "10px" }}>
+                  <h4 style={{ marginBottom: "12px" }}>FABRIC & TEXTURE:</h4>
+                  <div style={{ display: "flex", gap: "14px" }}>
                     {fabric.map((key) => (
                       <div
                         key={key}
                         title={fabrics[key].name}
                         style={{
-                          width: "45px",
-                          height: "45px",
+                          width: "40px",
+                          height: "40px",
                           borderRadius: "50%",
                           backgroundImage: `url(${fabrics[key].image})`,
                           backgroundSize: "cover",
                           backgroundPosition: "center",
-                          border: "1px solid rgba(255,255,255,0.3)",
                         }}
                       />
                     ))}
@@ -204,21 +236,33 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
                 </div>
               )}
 
-              <div style={{ display: "flex", justifyContent: "right", translate:"0px 180px",}}>
-                <button onClick={() => setExpand(true)} style={{border: "none", background:"none", cursor: "pointer" }}>
-                  <img 
-                    src="/images/Maximize.png"
-                    alt="expand"
-                    width="25px"
-                    height="25px"
-                  />
-                </button>
-              </div>
+              {metals.length > 0 && (
+                <div>
+                  <h4 style={{ marginBottom: "12px" }}>METAL ACCENTS:</h4>
+                  <div style={{ display: "flex", gap: "14px" }}>
+                    {metals.map((key) => (
+                      <div
+                        key={key}
+                        title={fabrics[key].name}
+                        style={{
+                          width: "40px",
+                          height: "40px",
+                          borderRadius: "50%",
+                          backgroundImage: `url(${fabrics[key].image})`,
+                          backgroundSize: "cover",
+                          backgroundPosition: "center",
+                        }}
+                      />
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
-            
+          
+         
           {/* progress bars */}
-          <div style={{ display: "flex", gap: "8px", width: "85vw", margin: "0 auto", paddingTop: "20px" }}>
+          <div style={{ display: "flex", gap: "10px", width: "85vw", margin: "0 auto", paddingTop: "20px" }}>
             {slides.map((s, i) => (
               <button
                 key={i}
@@ -236,8 +280,8 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
                   style={{
                     display: "block",
                     height: "4px",
-                    background: "grey",
-                    borderRadius: "3px",
+                    background: "#D8D8D8",
+                    borderRadius: "10px",
                     overflow: "hidden",
                   }}
                 >
@@ -246,7 +290,7 @@ function Carousels({ slides, color, description, interval = 12000 }: CarouselPro
                     style={{
                       display: "block",
                       height: "100%",
-                      background: "black",
+                      background: "#171717",
                       transformOrigin: "left",
                       transform: i < currentIndex ? "scaleX(1)" : "scaleX(0)",
                       animation:
