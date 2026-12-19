@@ -7,9 +7,10 @@ function WomenPage() {
   const [colors, setColors] = useState<string[]>([]);
   const [sizes, setSizes] = useState<string[]>([]);
   const [priceRange, setPriceRange] = useState<[number, number]>([0, 1000]);
+  const [sortBy, setSortBy] = useState("featured");
 
   return (
-    <div style={{ display: "flex" }}>
+    <div style={{ display: "flex", flexDirection: "column", marginBottom: "80px"}}>
       <FilterSidePanel
         group={group}
         setGroup={setGroup}
@@ -19,11 +20,15 @@ function WomenPage() {
         setSizes={setSizes}
         priceRange={priceRange}
         setPriceRange={setPriceRange}
+        sortBy={sortBy}
+        setSortBy={setSortBy}
+        gender={"WOMEN'S"}
       />
 
       <ProductGrid
         category="women"
         filters={{ group, colors, sizes, priceRange }}
+        sortBy={sortBy}
       />
     </div>
   );

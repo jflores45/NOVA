@@ -188,7 +188,7 @@ export const products = [
     category: "women",
     group: "Accessories",
     collection: "butter-yellow",
-    description: "100% cashmere sweater",
+    description: "100% cotton socks",
     images: ["/images/Cassie_Socks.png"],
     variants: [
       { size: "s", color: "yellow", stock: 5 },
@@ -271,7 +271,55 @@ export const products = [
     collection: "powder-pink",
     description: "Turtleneck worn in the Lola editorial",
     images: [
-      "/images/daisy-flat.png",
+      "/images/daisy-flat.avif",
+    ],
+    variants: [
+      { size: "s", color: "red", stock: 5 },
+      { size: "m", color: "red", stock: 3 },
+      { size: "l", color: "red", stock: 0 },
+    ],
+  },
+  {
+    name: "Wimsy Dress",
+    price: 60,
+    category: "women",
+    group: "Top",
+    collection: "lime-green",
+    description: "Silk dress",
+    images: [
+      "/images/wimsy-dress.avif",
+    ],
+    variants: [
+      { size: "s", color: "red", stock: 5 },
+      { size: "m", color: "red", stock: 3 },
+      { size: "l", color: "red", stock: 0 },
+    ],
+  },
+  {
+    name: "Wimsy Top",
+    price: 60,
+    category: "women",
+    group: "Top",
+    collection: "lime-green",
+    description: "crotchet long sleeve",
+    images: [
+      "/images/wimsy-top.png",
+    ],
+    variants: [
+      { size: "s", color: "red", stock: 5 },
+      { size: "m", color: "red", stock: 3 },
+      { size: "l", color: "red", stock: 0 },
+    ],
+  },
+  {
+    name: "Wimsy Flat",
+    price: 60,
+    category: "women",
+    group: "Shoes",
+    collection: "lime-green",
+    description: "greeny stiletto flat",
+    images: [
+      "/images/wimsy-heel.avif",
     ],
     variants: [
       { size: "s", color: "red", stock: 5 },
@@ -665,7 +713,7 @@ export const colorTrends = [
         
         designer: "Chanel",
         director: "Matthieu Blazy",
-        season: "Paris Fall 2026: Ready to Wear",
+        season: "PARIS 2026: Ready to Wear",
         model: "Vika Evseeva - Look ?"
       },
       {
@@ -675,7 +723,7 @@ export const colorTrends = [
         designer: "Louis Vuitton",
         director: "Pharrell Williams",
         stylist: "Matthew Henson",
-        season: "Paris Fall 2026: Men's Ready to Wear",
+        season: "PARIS 2026: Men's Ready to Wear",
         model: "Timilehin Owolabi - Look 1"
       },
       {
@@ -685,7 +733,7 @@ export const colorTrends = [
         designer: "Willy Chavarria",
         director: "Willy Chavarria",
         stylist: "Carlos Nazario",
-        season: "Paris Fall 2025: Men's Ready to Wear",
+        season: "PARIS 2025: Men's Ready to Wear",
         model: "? - Look 46"
       },
       {
@@ -694,7 +742,7 @@ export const colorTrends = [
 
         designer: "Chanel",
         director: "Matthieu Blazy",
-        season: "Paris Fall 2025: Women's Ready to Wear",
+        season: "PARIS 2025: Women's Ready to Wear",
         model: "Sofia Steinberg - Look 25"
       },
       {
@@ -704,7 +752,7 @@ export const colorTrends = [
         designer: "Lacoste",
         stylist: "Jacob K",
         director: "Pelagia Kolotouros",
-        season: "Fall Paris 2026: Ready to Wear",
+        season: "PARIS 2026: Ready to Wear",
         model: "? - Look 29"
       },
     ],
@@ -724,7 +772,7 @@ export const colorTrends = [
 
         designer: "Chanel",
         director: "Matthieu Blazy",
-        season: "Paris Fall 2026: Haute Couture",
+        season: "PARIS 2026: Haute Couture",
         model: "Pang Yi - Look 35"
       },
       {
@@ -734,7 +782,7 @@ export const colorTrends = [
         designer: "Shushu Tong",
         director: "Liushu Lei and Yutong Jiang",
         stylist: "Liu Xiao",
-        season: "Shanghai Fall 2026: Ready to Wear",
+        season: "SHANGHAI 2026: Ready to Wear",
         model: "?"
       },
       {
@@ -743,7 +791,7 @@ export const colorTrends = [
 
         designer: "Carven",
         director: "Mark Howard Thomas",
-        season: "Paris Fall 2025: Ready to Wear",
+        season: "PARIS 2025: Ready to Wear",
         model: "Wang Fei - Look 20"
       },
       {
@@ -753,7 +801,7 @@ export const colorTrends = [
         designer: "Amiri",
         director: "Mike Amiri",
         stylist: "Ellie Grace Cumming",
-        season: "Paris Fall 2026: Men's Ready to Wear",
+        season: "PARIS 2026: Men's Ready to Wear",
         model: "Lebo Malope - Look 6"
       },
       {
@@ -762,7 +810,7 @@ export const colorTrends = [
 
         designer: "Chanel",
         director: "Matthieu Blazy",
-        season: "Paris Fall 2026: Women's Ready to Wear",
+        season: "PARIS 2026: Women's Ready to Wear",
         model: "Renée - Look 13"
       },
     ],
@@ -783,7 +831,7 @@ export const colorTrends = [
         designer: "Schiaparelli",
         director: "Daniel Roseberry",
         stylist: "Marie Chaix ",
-        season: "Paris Fall 2026: ",
+        season: "PARIS 2026: ",
         model: "? - Look 3"
       },
       {
@@ -793,7 +841,7 @@ export const colorTrends = [
         designer: "Sacai",
         director: "Chitose Abe",
         stylist: "Karl Templer",
-        season: "Paris Fall 2026: Ready to Wear",
+        season: "PARIS 2026: Ready to Wear",
         model: "Frauke Nijs - Look 51"
       },
       {
@@ -803,7 +851,7 @@ export const colorTrends = [
         designer: "Chanel",
         director: "Matthieu Blazy",
         stylist: "",
-        season: "Paris Fall 2026: Women's Ready to Wear",
+        season: "PARIS 2026: Women's Ready to Wear",
         model: "Bhavitha Mandava - Look 2"
       },
       {
@@ -813,7 +861,7 @@ export const colorTrends = [
         designer: "Gucci",
         director: "Gucci design studio",
         stylist: "Suzanne Koller",
-        season: "Milan Fall 2025: Ready to Wear",
+        season: "MILAN 2025: Ready to Wear",
         model: "Abdulsalam Adeigbe - Look 10"
       },
       {
@@ -823,7 +871,7 @@ export const colorTrends = [
         designer: "Gucci",
         director: "Gucci design studio",
         stylist: "Suzanne Koller",
-        season: "Milan Fall 2025: Ready to Wear",
+        season: "MILAN 2025: Ready to Wear",
         model: "Vanessa Warg - Look 10"
       },
     ],
@@ -844,7 +892,7 @@ export const colorTrends = [
         designer: "Gucci",
         director: "Gucci design studio",
         stylist: "Suzanne Koller",
-        season: "Milan Fall 2025: Ready to Wear",
+        season: "MILAN 2025: Ready to Wear",
         model: "Ella Dalton - Look 23"
       },
       {
@@ -854,7 +902,7 @@ export const colorTrends = [
         designer: "Giorgio Armani",
         director: "Leo Dell'Orco",
         stylist: "",
-        season: "Milan Fall 2026: Men's Ready to Wear",
+        season: "MILAN 2026: Men's Ready to Wear",
         model: "? - Look 59"
       },
       {
@@ -864,7 +912,7 @@ export const colorTrends = [
         designer: "Amiri",
         director: "Mike Amiri",
         stylist: "Ellie Grace Cumming",
-        season: "Paris Fall 2026: Men's Ready to Wear",
+        season: "PARIS 2026: Men's Ready to Wear",
         model: "Nana Yaw Akuamoah - Look 19"
       },
       {
@@ -874,7 +922,7 @@ export const colorTrends = [
         designer: "Dolce and Gabbana",
         director: "Domenico Dolce and Stefano Gabbana ",
         stylist: "Karl Templer",
-        season: "Milan Fall 2026: Men's Redy to Wear",
+        season: "MILAN 2026: Men's Redy to Wear",
         model: "Matthew Seymour - Look 11"
       },
     ],
@@ -895,7 +943,7 @@ export const colorTrends = [
         designer: "Christian Dior",
         director: "Jonathan Anderson",
         stylist: "Benjamin Bruno",
-        season: "Paris Fall 2026: Haute Couture",
+        season: "PARIS 2026: Haute Couture",
         model: "? - Look 5"
       },
       {
@@ -905,7 +953,7 @@ export const colorTrends = [
         designer: "shushu tong",
         director: "Liushu Lei and Yutong Jiang",
         stylist: "Liu Xiao",
-        season: "Shanghai Fall 2026: Ready to Wear",
+        season: "SHANGHAI 2026: Ready to Wear",
         model: "? - Look 15"
       },
       {
@@ -915,7 +963,7 @@ export const colorTrends = [
         designer: "Comme des Garçons Homme Plus",
         director: "Rei Kawakubo",
         stylist: "Rei Kawakubo",
-        season: "Paris Fall 2025: Men's Ready to Wear",
+        season: "PARIS 2025: Men's Ready to Wear",
         model: "Jibriil Ollow - Look 1"
       },
       {
@@ -925,7 +973,7 @@ export const colorTrends = [
         designer: "Gucci",
         director: "Gucci design studio",
         stylist: "Suzanne Koller",
-        season: "Milan Fall 2025: Ready to Wear",
+        season: "MILAN 2025: Ready to Wear",
         model: "? - Look 13"
       },
       {
@@ -935,7 +983,7 @@ export const colorTrends = [
         designer: "Chanel design studio",
         director: "Louise Trotter",
         stylist: "",
-        season: "Paris Fall 2025: Women's Ready to Wear",
+        season: "PARIS 2025: Women's Ready to Wear",
         model: "Claire Marie Biegalski - Look 26"
       },
     ],

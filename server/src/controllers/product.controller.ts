@@ -40,34 +40,32 @@ export async function getProducts (req: Request, res: Response ) {
 };
 
 // GET /api/products/:id
-export async function getProduct(req: Request, res: Response ) {
+export async function getProduct(req: Request, res: Response) {
   try {
-    const productId = Number(req.params?.id);
+    const productId = Number(req.params.id);
+
+    if (!Number.isInteger(productId)) {
+      return res.status(400).json({ message: "Invalid product ID" });
+    }
 
     const product = await prisma.product.findUnique({
-      where: { 
-        id: productId, 
+      where: {
+        id: productId,
       },
-      select: {
-        id: true,
-        price: true,
-        description: true,
-        collection: true,
-        featured: true,
+      include: {
         images: true,
-        name: true,
-        category: true,
-        createdAt: true,
-        updatedAt: true,
       },
     });
 
-    res.json(product);
+    if (!product) {
+      return res.status(404).json({ message: "Product not found" });
+    }
+
+    return res.json(product);
   } catch (error) {
-    res.status(500).json({
-      message: "Server error",
-    });
-}
+    console.error("Error fetching product:", error);
+    return res.status(500).json({ message: "Server error" });
+  }
 }
 
 // GET /api/products/category/:category

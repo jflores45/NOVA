@@ -16,7 +16,7 @@ function Footer() {
         }}
       >
         <section>
-          <h3>Explore Nova</h3>
+          <h4>Explore Nova</h4>
           <p>Women Winter '25</p>
           <p>Men Winter '25</p>
           <p>Women Fall '25</p>
@@ -24,14 +24,14 @@ function Footer() {
         </section>
 
         <section>
-          <h3>Client Services</h3>
+          <h4>Client Services</h4>
           <p>Delivery & Returns</p>
           <p>Contact Us</p>
           <p>FAQ</p>
         </section>
 
         <section>
-          <h3>Legal</h3>
+          <h4>Legal</h4>
           <p>Privacy Policy</p>
           <p>Cookie Policy</p>
           <p>Terms & Conditions</p>
@@ -39,7 +39,7 @@ function Footer() {
         </section>
 
         <section>
-          <h3>Subscribe To Our Newsletter</h3>
+          <h4>Subscribe To Our Newsletter</h4>
 
           <p>
             Subscribe to receive the latest news, exclusive events, and fashion
@@ -48,12 +48,14 @@ function Footer() {
 
           <input
             type="email"
-            placeholder="* Email"
+            placeholder="Email"
             style={{
-              width: "500px",
-              height: "30px",
-              borderBottom: "solid 2px white",
-              background: "none",
+              width: "400px",
+              height: "40px",
+              border: "none",
+              borderRadius: "20px",
+              paddingLeft: "16px",
+              boxSizing: "border-box"
             }}
           />
         </section>

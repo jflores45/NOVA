@@ -20,6 +20,7 @@ export type Product = {
   collection?: string;
   category: string;
   featured: boolean;
+  createdAt: string;
   images: ProductImage[];
   variants: ProductVariant[];
 };

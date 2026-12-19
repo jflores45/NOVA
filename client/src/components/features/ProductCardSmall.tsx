@@ -11,11 +11,12 @@ function ProductCardSmall({ product }: ProductCardProps) {
       to={`/product/${product.id}`}
       style={{ textDecoration: "none", color: "inherit" }}
     >
-      <div style={{ position: "relative", width: "300px", height: "350px" }}>
+      <div style={{ textAlign: "left", height: "400px", width: "250px", padding:"10px" }}>
+      <div style={{ position: "relative", width: "100%", height: "350px" }}>
         <img
           src={product.images[0]?.url}
           alt={product.name}
-          width="300"
+          width="100%"
           height="350"
           style={{ objectFit: "cover" }}
         />
@@ -23,8 +24,8 @@ function ProductCardSmall({ product }: ProductCardProps) {
         <button
           style={{
             position: "absolute",
-            bottom: "10px",
-            right: "10px",
+            bottom: "20px",
+            right: "40px",
             background: "none",
             border: "none",
             padding: "8px",
@@ -35,9 +36,10 @@ function ProductCardSmall({ product }: ProductCardProps) {
         </button>
       </div>
 
-      <div style={{ lineHeight: "0.8" }}>
-        <p>{product.name}</p>
-        <p>${product.price}</p>
+      <div style={{ display: "flex", flexDirection: "row", justifyContent:"space-between", gap:"0px" }}>
+          <p>{product.name}</p>
+          <p>${product.price}</p>
+      </div>
       </div>
     </Link>
   );
