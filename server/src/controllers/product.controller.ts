@@ -54,6 +54,7 @@ export async function getProduct(req: Request, res: Response) {
       },
       include: {
         images: true,
+        variants: true,
       },
     });
 
