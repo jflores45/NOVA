@@ -1,18 +1,21 @@
 import { useParams } from "react-router-dom";
 import { useState, useEffect } from "react";
 import type { Product } from "../types/Product";
+import { getGuestId } from "../utils/guestId";
 
-// const SIZE_ORDER = ["xs", "s", "m", "l", "xl"];
+const SIZE_ORDER = ["xs", "s", "m", "l", "xl"];
 
 function ItemPage() {
   const { id } = useParams();
   const [item, setItem] = useState<Product | null>(null);
   const [itemImage, setItemImage] = useState<string | null>(null);
+  const [SelectSize, setSelectedSize] = useState<string | null>(null);
   // const [color, setColor] = useState<string | null>(null);
   // const [size, setSize] = useState<string | null>(null);
   const [status, setStatus] = useState< "loading" | "ready" | "notfound" | "error">("loading");
+  const [cartError, setCartError] = useState<string | null>(null);
   // const [error, setError] = useState<string | null>(null);
-
+  
   useEffect(() => {
     async function loadItem() {
       try {
@@ -36,9 +39,34 @@ function ItemPage() {
     loadItem();
   }, [id]);
 
-   if (status === "loading") return <p>Loading...</p>;
+  async function handleAddCart(variantId: number, quantity = 1) {
+    try {
+        const res = await fetch(`${import.meta.env.VITE_API_URL}/api/cart/items`, {
+         method: "POST",
+         headers: { "Content-Type": "application/json", "x-guest-id": getGuestId()},
+         body: JSON.stringify({ variantId, quantity }),
+       });
+
+        if (res.status === 404) {
+         setStatus("notfound");
+         return;
+       }
+       if (!res.ok) {
+        const body = await res.text();
+        console.log(res.status, body);
+        throw new Error("Request failed");
+      }
+
+    } catch (error) {
+        setCartError("Couldn't add to cart. Please try again.");
+     }
+ }
+
+  if (status === "loading") return <p>Loading...</p>;
   if (status === "error") return <p>Something went wrong. Please try again.</p>;
   if (status === "notfound" || !item) return <h2>Item not found</h2>;
+
+  const selected = item.variants.find((v) => v.size === SelectSize);
 
   return (
     <div
@@ -81,19 +109,43 @@ function ItemPage() {
               style={{
                 width: "min(45vw, 600px)",
                 height: "600px",
-                objectFit: "cover",
+                objectFit:"cover",
               }}
             />
           )}
         </div>
 
         <div style={{ flex: 1, paddingLeft: "20px" }}>
-          <h1>{item.name}</h1>
+
+          <div style={{display:"flex", justifyContent:"space-between"}}>
+            <h1>{item.name}</h1>
+            <button>save</button>
+            {/* <img src="/images/Heart.png" alt="Save" /> */}
+          </div>
+
           <p>${item.price}</p>
+
+          {SIZE_ORDER.map((size) => (
+            <button key={size} type="button" onClick={() => setSelectedSize(size)}>
+              {size}
+            </button>
+          ))}
+          
           <p>{item.description}</p>
 
-            {/* have alter text for sold out */}
-          <button type="button">ADD TO CART</button>
+            <button
+              type="button"
+              disabled={!selected || selected.stock === 0}
+              onClick={() => selected && handleAddCart(selected.id, 1)}
+            >
+              {!selected
+                ? "SELECT A SIZE"
+                : selected.stock === 0
+                  ? "SOLD OUT"
+                  : "ADD TO CART"}
+            </button>
+
+            {cartError && <p>{cartError}</p>}
 
         </div>
       </div>
