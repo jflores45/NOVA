@@ -10,8 +10,8 @@ const router = Router();
 
 router.get("/wishlist", getWishList);
 
-router.get("/cart/wishlist", addItems);
+router.post("/cart/wishlist", addItems);
 
-router.get("/wishlist/:productId", deleteItem);
+router.delete("/wishlist/:productId", deleteItem);
 
 export default router;

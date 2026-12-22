@@ -23,7 +23,8 @@ function BlogCard() {
                 backgroundColor: "black",
                 color: "white",
                 padding: "10px",
-                borderRadius: "10px",
+                borderRadius: "3px",
+                border: "none"
               }}
             >
               Shop Now
@@ -35,7 +36,8 @@ function BlogCard() {
                 backgroundColor: "black",
                 color: "white",
                 padding: "10px",
-                borderRadius: "10px",
+                borderRadius: "3px",
+                border: "none"
               }}
             >
               Learn More
@@ -62,7 +64,8 @@ function BlogCard() {
                 backgroundColor: "black",
                 color: "white",
                 padding: "10px",
-                borderRadius: "10px",
+                borderRadius: "3px",
+                border: "none"
               }}
             >
               Shop Now
@@ -74,7 +77,8 @@ function BlogCard() {
                 backgroundColor: "black",
                 color: "white",
                 padding: "10px",
-                borderRadius: "10px",
+                borderRadius: "3px",
+                border: "none"
               }}
             >
               Learn More
