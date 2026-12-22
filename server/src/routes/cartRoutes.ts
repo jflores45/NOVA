@@ -2,6 +2,7 @@ import { Router } from "express";
 
 import {
   getCart,
+  getItem,
   addItems,
   updateItem,
   deletedItem
@@ -9,12 +10,14 @@ import {
 
 const router = Router();
 
-router.get("/cart", getCart);
+router.get("/", getCart);
 
-router.get("/cart/items", addItems);
+router.get("/items", getItem);
 
-router.get("/cart/items/:id", updateItem);
+router.post("/items", addItems);
 
-router.get("/cart/items/:id", deletedItem);
+router.patch("/items/:id", updateItem);
+
+router.delete("/items/:id", deletedItem);
 
 export default router;
