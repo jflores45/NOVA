@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
 import CartGrid from "../components/features/CartGrid";
 import type { CartLine } from "../types/Cart";
-// import { API_URL } from "../config";
+import { getGuestId } from "../utils/guestId";
 
 function CartPage() {
   const [carts, setCarts] = useState<CartLine[]>([]);
   const [status, setStatus] = useState<"loading" | "ready" | "unauthorized" | "error">("loading");
-
+  type CartResponse = { id: number | null; items: CartLine[] };
+  
   useEffect(() => {
-    // fetch(`${API_URL}/api/cart`, { credentials: "include" })
-    fetch(`${import.meta.env.VITE_API_URL}/api/cart`)
+    fetch(`${import.meta.env.VITE_API_URL}/api/cart`, {
+      headers: { "x-guest-id": getGuestId() }
+    })
       .then((res) => {
         if (res.status === 401) {
           setStatus("unauthorized");
@@ -24,9 +26,9 @@ function CartPage() {
         if (!res.ok) throw new Error("Request failed");
         return res.json();
       })
-      .then((data: CartLine[] | null) => {
+      .then((data: CartResponse | null) => {
         if (data) {
-          setCarts(data);
+          setCarts(data.items);
           setStatus("ready");
         }
       })

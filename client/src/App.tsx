@@ -23,7 +23,6 @@ function App() {
         <Route path="/men" element={<MenPage />} />
         <Route path="/cart" element={<CartPage />} />
         <Route path="/likes" element={<LikePage />} />
-        {/* <Route path="/product" element={<ProductPage />} /> */}
         <Route path="/product/:id" element={<ItemPage />} />
       </Routes>
       <Footer />
