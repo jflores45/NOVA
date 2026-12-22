@@ -9,8 +9,8 @@ export type CartLine = {
     product: {
       id: number;
       name: string;
-      price: string | number;
-      images: { url: string }[];
+      price: string;
+      images: { id: number; url: string; sortOrder: number }[];
     };
   };
 };
